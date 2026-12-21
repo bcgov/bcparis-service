@@ -27,7 +27,7 @@
 		<project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 
 		<springboot.version>2.7.3</springboot.version>
-		<tomcat.version>9.0.123</tomcat.version>
+		<tomcat.version>9.0.124</tomcat.version>
 		<springcloud.version>2021.0.1</springcloud.version>
 		<swagger-springmvc.version>1.0.2</swagger-springmvc.version>
 
